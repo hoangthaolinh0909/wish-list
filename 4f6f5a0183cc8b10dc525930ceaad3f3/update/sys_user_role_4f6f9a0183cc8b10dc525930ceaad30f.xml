@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>Default admin role</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>FMm3IyAFL3n+o3U7zzaRt+Vmh59D06P5Jw9eS2AXtHA=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1096249_my_git_0.admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-03 03:22:45</sys_created_on>
+        <sys_id>4f6f9a0183cc8b10dc525930ceaad30f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1096249_my_git_0.admin</sys_name>
+        <sys_package display_value="my_github_test_app" source="x_1096249_my_git_0">4f6f5a0183cc8b10dc525930ceaad3f3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="my_github_test_app">4f6f5a0183cc8b10dc525930ceaad3f3</sys_scope>
+        <sys_update_name>sys_user_role_4f6f9a0183cc8b10dc525930ceaad30f</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-03 03:22:45</sys_updated_on>
+    </sys_user_role>
+</record_update>
